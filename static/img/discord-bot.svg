@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 628" width="520" height="628" font-family="Helvetica, Arial, sans-serif">
+<style>.h{fill:#fff;font-size:15px;font-weight:700} .cmd{fill:#c9cdfb;font-size:13.5px;font-weight:700} .d{fill:#dbdee1;font-size:13.5px}</style>
+<rect width="520" height="628" rx="18" fill="#313338"/>
+<rect width="520" height="46" rx="18" fill="#2b2d31"/><rect y="28" width="520" height="18" fill="#2b2d31"/>
+<text x="22" y="30" fill="#80848e" font-size="20" font-weight="700">#</text><text x="42" y="30" fill="#fff" font-size="16" font-weight="700">commands</text>
+<circle cx="50" cy="78" r="20" fill="#5865f2"/><text x="50" y="84" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">B</text>
+<text x="92" y="68" fill="#fff" font-size="15" font-weight="700">Kodland Bot <tspan fill="#fff" font-size="10" font-weight="700"> </tspan></text>
+<rect x="190" y="56" width="34" height="16" rx="4" fill="#5865f2"/><text x="207" y="68" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">BOT</text>
+<text x="92" y="96" class="h">Basic</text>
+<text x="92" y="122"><tspan class="cmd">?add 3 4</tspan><tspan class="d">: adds two numbers</tspan></text>
+<text x="92" y="144"><tspan class="cmd">?roll 2d6</tspan><tspan class="d">: rolls dice</tspan></text>
+<text x="92" y="166"><tspan class="cmd">?choose a b c</tspan><tspan class="d">: picks one option</tspan></text>
+<text x="92" y="188"><tspan class="cmd">?repeat 3 hello</tspan><tspan class="d">: repeats a message (max 10)</tspan></text>
+<text x="92" y="210"><tspan class="cmd">?joined @user</tspan><tspan class="d">: shows when someone joined</tspan></text>
+<text x="92" y="232"><tspan class="cmd">?account [@user]</tspan><tspan class="d">: how old a Discord account is</tspan></text>
+<text x="92" y="254"><tspan class="cmd">?cool bot</tspan><tspan class="d">: says if the bot is cool</tspan></text>
+<text x="92" y="276"><tspan class="cmd">?mem</tspan><tspan class="d">: sends a random image</tspan></text>
+<text x="92" y="308" class="h">Fun</text>
+<text x="92" y="334"><tspan class="cmd">?8ball &lt;question&gt;</tspan><tspan class="d">: the magic 8-ball answers</tspan></text>
+<text x="92" y="356"><tspan class="cmd">?coinflip</tspan><tspan class="d">: heads or tails</tspan></text>
+<text x="92" y="378"><tspan class="cmd">?rps rock|paper|scissors</tspan><tspan class="d">: plays against the bot</tspan></text>
+<text x="92" y="400"><tspan class="cmd">?guess</tspan><tspan class="d">: guess the number from 1 to 10</tspan></text>
+<text x="92" y="422"><tspan class="cmd">?say &lt;text&gt;</tspan><tspan class="d">: the bot writes for you</tspan></text>
+<text x="92" y="454" class="h">Utility</text>
+<text x="92" y="480"><tspan class="cmd">?ping</tspan><tspan class="d">: shows the bot's latency</tspan></text>
+<text x="92" y="502"><tspan class="cmd">?avatar [@user]</tspan><tspan class="d">: shows a profile picture</tspan></text>
+<text x="92" y="524"><tspan class="cmd">?userinfo [@user]</tspan><tspan class="d">: join date and roles</tspan></text>
+<text x="92" y="546"><tspan class="cmd">?serverinfo</tspan><tspan class="d">: members, channels, creation date</tspan></text>
+<text x="92" y="568"><tspan class="cmd">?poll "Q" A B</tspan><tspan class="d">: creates a poll</tspan></text>
+<text x="92" y="590"><tspan class="cmd">?remind 10 text</tspan><tspan class="d">: reminds you after 10 minutes</tspan></text>
+</svg>
