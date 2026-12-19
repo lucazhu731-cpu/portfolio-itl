@@ -16,15 +16,19 @@
         <ul class="main-nav__list main-list">
           <li class="main-list__item list-item">
             <a class="list-item__link" href="#home">HOME</a>
+            <span class="tr">首页 · Home</span>
           </li>
           <li class="main-list__item list-item">
             <a class="list-item__link" href="#about">CHI SONO</a>
+            <span class="tr">关于我 · About me</span>
           </li>
           <li class="main-list__item list-item">
             <a class="list-item__link" href="#skills">LE MIE COMPETENZE</a>
+            <span class="tr">我的技能 · My skills</span>
           </li>
           <li class="main-list__item list-item">
             <a class="list-item__link" href="#feedback">CONTATTI</a>
+            <span class="tr">联系我 · Contact</span>
           </li>
         </ul>
       </nav>
@@ -33,20 +37,42 @@
       <!-- Anteprima della sezione -->
       <section class="main__home home" id="home">
         <h1 class="home__title">LUCA T.</h1>
+        <div class="flags">
+          <svg class="flag" viewBox="0 0 3 2" width="60" height="40" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#FFFFFF"/><rect x="2" width="1" height="2" fill="#CE2B37"/></svg>
+          <svg class="flag" viewBox="0 0 30 20" width="60" height="40" aria-hidden="true"><rect width="30" height="20" fill="#DE2910"/><g fill="#FFDE00"><polygon points="5.00,2.00 5.67,4.07 7.85,4.07 6.09,5.35 6.76,7.43 5.00,6.15 3.24,7.43 3.91,5.35 2.15,4.07 4.33,4.07"/><polygon points="9.14,2.51 9.62,1.97 9.25,1.34 9.91,1.63 10.39,1.08 10.33,1.80 11.00,2.09 10.29,2.25 10.22,2.97 9.85,2.35"/><polygon points="11.01,4.14 11.66,3.82 11.56,3.10 12.07,3.62 12.72,3.30 12.38,3.95 12.88,4.47 12.17,4.34 11.83,4.99 11.73,4.27"/><polygon points="11.04,6.73 11.76,6.70 11.96,6.00 12.21,6.68 12.94,6.66 12.37,7.10 12.62,7.79 12.01,7.38 11.44,7.83 11.64,7.13"/><polygon points="9.22,8.38 9.90,8.63 10.35,8.06 10.32,8.79 11.00,9.05 10.30,9.24 10.26,9.96 9.87,9.36 9.16,9.55 9.62,8.98"/></g></svg>
+        </div>
         <p class="home__subtitle">GIOVANE PROGRAMMATORE PYTHON E WEB-DEVELOPER</p>
+        <p class="tr tr--big">年轻的 Python 程序员和网页开发者</p>
+        <p class="tr tr--big">YOUNG PYTHON PROGRAMMER AND WEB DEVELOPER</p>
       </section>
       <!-- Sezione "Chi sono" -->
       <section class="main__about about" id="about">
         <h2 class="about__title">CHI SONO</h2>
+        <p class="tr title-tr">关于我 · ABOUT ME</p>
         <div class="about__info info-block">
-          <p class="info-block__text">
-            Ciao! Sono Luca e studio programmazione da circa un anno con Kodland.
-            Ho iniziato con Python e i giochi, poi sono passato a Python Pro, dove creo
-            bot per Discord e siti web con Flask e database SQL.
-            Mi piace costruire progetti veri, lavorare in squadra e imparare in fretta
-            cose nuove. Parlo italiano, inglese e cinese, e mi appassionano
-            l'aviazione e il mondo degli affari.
-          </p>
+          <div class="info-block__text">
+            <p>
+              Ciao! Sono Luca e studio programmazione da circa un anno con Kodland.
+              Ho iniziato con Python e i giochi, poi sono passato a Python Pro, dove creo
+              bot per Discord e siti web con Flask e database SQL.
+              Mi piace costruire progetti veri, lavorare in squadra e imparare in fretta
+              cose nuove. Parlo italiano, inglese e cinese, e mi appassionano
+              l'aviazione e il mondo degli affari.
+            </p>
+            <p class="tr tr--block">
+              你好！我叫 Luca，在 Kodland 学习编程大约一年了。我从 Python 和游戏开始，
+              后来进入 Python Pro 课程，用 Flask 和 SQL 数据库制作 Discord 机器人和网站。
+              我喜欢做真正的项目、团队合作，也能很快学会新东西。
+              我会说意大利语、英语和中文，对航空和商业很感兴趣。
+            </p>
+            <p class="tr tr--block">
+              Hi! I'm Luca and I have been learning programming with Kodland for about a year.
+              I started with Python and games, then moved on to Python Pro, where I build
+              Discord bots and websites with Flask and SQL databases. I like building real
+              projects, working in a team and learning new things fast. I speak Italian,
+              English and Chinese, and I am passionate about aviation and business.
+            </p>
+          </div>
           <img
             class="info-block__img"
             src="../static/img/profile.png"
@@ -58,65 +84,101 @@
       </section>
       <!-- Sezione competenze -->
       <section class="main__skills skills" id="skills">
-        <h2 class="skills__title">LE MIE COMPETENZE</h2>
+        <div>
+          <h2 class="skills__title">LE MIE COMPETENZE</h2>
+          <p class="tr title-tr">我的技能 · MY SKILLS</p>
+        </div>
         <form action="/#project" method="POST">
           <ul class="skills__list skills-list">
             <li class="skills-list__skill skill {% if button_python %}skill--active{% endif %}">
               <img class="skill__img" src="../static/img/python.png" alt="python" width="150" height="150" />
-              <span class="skill__info">Python: variabili, funzioni, classi e librerie</span>
-              <input class="skill__button" type="submit" name="button_python" value="MOSTRA PROGETTO">
+              <span class="skill__info">Python: variabili, funzioni, classi e librerie
+                <span class="tr">Python：变量、函数、类和库</span>
+                <span class="tr">Python: variables, functions, classes and libraries</span>
+              </span>
+              <button class="skill__button" type="submit" name="button_python" value="MOSTRA PROGETTO">MOSTRA PROGETTO<span class="tr">查看项目 · Show project</span></button>
             </li>
             <li class="skills-list__skill skill {% if button_discord %}skill--active{% endif %}">
               <img class="skill__img" src="../static/img/discord.png" alt="discord" width="150" height="150" />
-              <span class="skill__info">Bot di Discord con discord.py</span>
-              <input class="skill__button" type="submit" name="button_discord" value="MOSTRA PROGETTO">
+              <span class="skill__info">Bot di Discord con discord.py
+                <span class="tr">用 discord.py 制作 Discord 机器人</span>
+                <span class="tr">Discord bots with discord.py</span>
+              </span>
+              <button class="skill__button" type="submit" name="button_discord" value="MOSTRA PROGETTO">MOSTRA PROGETTO<span class="tr">查看项目 · Show project</span></button>
             </li>
             <li class="skills-list__skill skill {% if button_html %}skill--active{% endif %}">
               <img class="skill__img" src="../static/img/html.png" alt="html" width="150" height="150" />
-              <span class="skill__info">Siti web con HTML, CSS e Flask</span>
-              <input class="skill__button" type="submit" name="button_html" value="MOSTRA PROGETTO">
+              <span class="skill__info">Siti web con HTML, CSS e Flask
+                <span class="tr">用 HTML、CSS 和 Flask 制作网站</span>
+                <span class="tr">Websites with HTML, CSS and Flask</span>
+              </span>
+              <button class="skill__button" type="submit" name="button_html" value="MOSTRA PROGETTO">MOSTRA PROGETTO<span class="tr">查看项目 · Show project</span></button>
             </li>
             <li class="skills-list__skill skill {% if button_db %}skill--active{% endif %}">
               <img class="skill__img" src="../static/img/db.webp" alt="SQL" width="150" height="150" />
-              <span class="skill__info">Database SQL con SQLite e SQLAlchemy</span>
-              <input class="skill__button" type="submit" name="button_db" value="MOSTRA PROGETTO">
+              <span class="skill__info">Database SQL con SQLite e SQLAlchemy
+                <span class="tr">用 SQLite 和 SQLAlchemy 做 SQL 数据库</span>
+                <span class="tr">SQL databases with SQLite and SQLAlchemy</span>
+              </span>
+              <button class="skill__button" type="submit" name="button_db" value="MOSTRA PROGETTO">MOSTRA PROGETTO<span class="tr">查看项目 · Show project</span></button>
             </li>
           </ul>
         </form>
         {% if project %}
           <div class="skills__project project" id="project">
-              <h3 class="project__title">{{ project.title }}</h3>
+              <div>
+                <h3 class="project__title">{{ project.title }}</h3>
+                <p class="tr">{{ project.title_zh }} · {{ project.title_en }}</p>
+              </div>
               <img class="project__img" src="../static/img/{{ project.img }}" alt="project" width="500">
-              <p class="project__text">{{ project.text }}</p>
+              <div class="project__text">
+                <p>{{ project.text }}</p>
+                <p class="tr tr--block">{{ project.text_zh }}</p>
+                <p class="tr tr--block">{{ project.text_en }}</p>
+              </div>
               <a class="project__link" href="{{ project.link }}" target="_blank">Apri con GitHub</a>
+              <span class="tr">在 GitHub 上打开 · Open on GitHub</span>
           </div>
         {% endif %}
       </section>
       <!-- Modulo di feedback -->
       <section class="main__feedback feedback" id="feedback">
-        <h2 class="feedback__title">FEEDBACK</h2>
+        <div>
+          <h2 class="feedback__title">FEEDBACK</h2>
+          <p class="tr title-tr">留言 · FEEDBACK</p>
+        </div>
         {% if message %}
-          <p class="feedback__message">{{ message }}</p>
+          <div class="feedback__message">
+            <p>Grazie! Ho ricevuto il tuo messaggio. Ti risponderò a {{ email }}.</p>
+            <p class="tr">谢谢！我已经收到你的留言，会回复到 {{ email }}。</p>
+            <p class="tr">Thank you! I received your message. I will reply to {{ email }}.</p>
+          </div>
         {% endif %}
         <form action="/feedback#feedback" method="POST" class="feedback__form form">
           <label for="email">
-            <input type="email" class="form__input" name="email" id="email" placeholder="Inserire l'e-mail" required>
+            <input type="email" class="form__input" name="email" id="email" placeholder="Inserire l'e-mail · 输入电子邮箱 · Enter your e-mail" required>
           </label>
           <label for="text">
-            <textarea name="text" class="form__input" id="text" cols="70" rows="10" required placeholder="Commenti"></textarea>
+            <textarea name="text" class="form__input" id="text" cols="70" rows="10" required placeholder="Commenti · 留言 · Comments"></textarea>
           </label>
-          <button class="form__button" type="submit">INVIA</button>
+          <button class="form__button" type="submit">INVIA<span class="tr">发送 · Send</span></button>
         </form>
+        <div class="feedback__contact">
+          <p>Oppure scrivimi direttamente:</p>
+          <p class="tr">或者直接给我写邮件 · Or write to me directly:</p>
+          <a class="feedback__mail" href="mailto:{{ contact_email }}">{{ contact_email }}</a>
+        </div>
       </section>
     </main>
     <!-- Un piè di pagina per i link ai social media -->
     <footer class="footer">
       <ul class="footer__list">
+        <li><a class="footer__link" href="mailto:{{ contact_email }}">E-mail</a></li>
         <li><a class="footer__link" href="https://github.com/lucazhu731-cpu" target="_blank">GitHub</a></li>
-        <li><a class="footer__link" href="https://github.com/lucazhu731-cpu/portfolio-itl" target="_blank">Codice di questo sito</a></li>
-        <li><a class="footer__link" href="#home">Torna su</a></li>
+        <li><a class="footer__link" href="https://github.com/lucazhu731-cpu/portfolio-itl" target="_blank">Codice di questo sito<span class="tr">本网站的代码 · Site code</span></a></li>
+        <li><a class="footer__link" href="#home">Torna su<span class="tr">回到顶部 · Back to top</span></a></li>
       </ul>
-      <p>© 2026 Luca T.</p>
+      <p>© 2026 Luca T. · {{ contact_email }}</p>
     </footer>
   </body>
 </html>
