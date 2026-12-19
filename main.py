@@ -16,7 +16,7 @@ projects = {
         'text_zh': '用 Python 和 Flask 做的网站，根据房屋面积、灯和电器计算一个家庭用多少电。',
         'text_en': 'A Python and Flask website that calculates how much energy a home uses, based on its size, lights and devices.',
         'img': 'python-project.png',
-        'link': 'https://github.com/lucazhu731-cpu',
+        'link': 'https://github.com/lucazhu731-cpu/ecocasa',
     },
     'button_discord': {
         'title': 'Bot di Discord',
@@ -25,8 +25,8 @@ projects = {
         'text': 'Un bot per Discord scritto in Python con la libreria discord.py: risponde ai comandi e invia immagini nel server.',
         'text_zh': '用 Python 和 discord.py 库写的 Discord 机器人：能回复指令，并在服务器里发送图片。',
         'text_en': 'A Discord bot written in Python with discord.py: it answers commands and sends images in the server.',
-        'img': 'discord.png',
-        'link': 'https://github.com/lucazhu731-cpu',
+        'img': 'discord-bot.svg',
+        'link': 'https://github.com/lucazhu731-cpu/discord-bot',
     },
     'button_html': {
         'title': 'Il mio portfolio',
